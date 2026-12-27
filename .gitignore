@@ -1,0 +1,29 @@
+# Build outputs & release binaries (upload binaries to GitHub Releases)
+bin/
+obj/
+build/
+release/
+*.o
+*.elf
+*.exe
+*.dll
+*.pdb
+
+# User / IDE / OS files
+*.user
+*.suo
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs, temp files, backups
+*.log
+*.tmp
+*.bak
+*.db
+address.txt
+PS5 Trophy Backups/
+__pycache__/
+*.pyc
